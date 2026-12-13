@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f8;
+    color: #222;
+}
+
+header {
+    background: #25245c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.form-section, .movie-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #25245c;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #25245c;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4845a0;
+}
+
+.movie-card {
+    border: 1px solid #ddd;
+    padding: 17px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #fafaff;
+}
+
+.movie-card h3 {
+    color: #25245c;
+    margin-bottom: 8px;
+}
+
+.movie-card p {
+    margin: 7px 0;
+}
+
+.delete-btn {
+    background: #d93636;
+    margin-top: 10px;
+}
+
+.delete-btn:hover {
+    background: #a91e1e;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #25245c;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 15px auto;
+    }
+}
