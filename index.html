@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 Movie Recommendation List</h1>
+    <p>Discover, organize and recommend your favourite movies!</p>
+</header>
+
+<main>
+    <section class="form-section">
+        <h2>Add a Movie</h2>
+
+        <input type="text" id="movieName" placeholder="Movie Name">
+
+        <select id="genre">
+            <option value="">Select Genre</option>
+            <option>Action</option>
+            <option>Comedy</option>
+            <option>Drama</option>
+            <option>Romance</option>
+            <option>Thriller</option>
+            <option>Science Fiction</option>
+            <option>Animation</option>
+        </select>
+
+        <input type="number" id="rating"
+               placeholder="Rating (1-10)" min="1" max="10">
+
+        <input type="text" id="recommendation"
+               placeholder="Why do you recommend it?">
+
+        <button onclick="addMovie()">Add Movie</button>
+    </section>
+
+    <section class="movie-section">
+        <h2>My Movie Collection</h2>
+
+        <input type="text" id="search"
+               placeholder="Search movies..."
+               oninput="displayMovies()">
+
+        <select id="filter" onchange="displayMovies()">
+            <option value="">All Genres</option>
+            <option>Action</option>
+            <option>Comedy</option>
+            <option>Drama</option>
+            <option>Romance</option>
+            <option>Thriller</option>
+            <option>Science Fiction</option>
+            <option>Animation</option>
+        </select>
+
+        <div id="movieList"></div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Movie Recommendation List | Team Innovates</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
